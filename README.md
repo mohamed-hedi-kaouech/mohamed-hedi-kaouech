@@ -38,40 +38,58 @@ Services run in Docker, protected by a firewall and Fail2ban, with daily backups
 | [localbudget](https://github.com/mohamed-hedi-kaouech/localbudget) | Privacy-first budget and expense tracker | Flutter |
 | [Atelier Kaouech](https://atelierkaouech.hedikaouech.com) | Live website for a carpentry workshop | HTML, CSS, JavaScript |
 
-## 🌍 Live apps
+## 📸 My work in pictures
 
-| App | Link |
-|---|---|
-| Portfolio, self-hosted on my homelab | [hedikaouech.com](https://www.hedikaouech.com) |
-| KT Pro, workwear showcase and ordering site | [ktprobyalvs.com](https://ktprobyalvs.com/) |
-| Atelier Kaouech, carpentry workshop website | [atelierkaouech.hedikaouech.com](https://atelierkaouech.hedikaouech.com) |
+### KT Pro
+🌐 [ktprobyalvs.com](https://ktprobyalvs.com/)
 
-<a href="https://ktprobyalvs.com/"><img src="assets/ktpro-1.jpg" width="49%" alt="KT Pro home page"></a>
-<a href="https://atelierkaouech.hedikaouech.com"><img src="assets/atelier-1.jpg" width="49%" alt="Atelier Kaouech home page"></a>
+Showcase and ordering site for professional workwear, with a cart and ordering over WhatsApp. Built as a team with Django.
 
-## 📸 Screenshots
+<img src="assets/ktpro-1.jpg" width="49%" alt="KT Pro home page"> <img src="assets/ktpro-2.jpg" width="49%" alt="KT Pro collection"> 
 
-**FinTrust**, digital banking platform (JavaFX)
+### Atelier Kaouech
+🌐 [atelierkaouech.hedikaouech.com](https://atelierkaouech.hedikaouech.com) · 💻 [Code](https://github.com/mohamed-hedi-kaouech/Atelier-Kaouech)
 
-<img src="assets/fintrust-1.jpg" width="49%" alt="FinTrust admin dashboard">
-<img src="assets/fintrust-2.jpg" width="49%" alt="FinTrust client dashboard">
+Website for a carpentry workshop in Ras Jbel, with a project gallery and quote requests over WhatsApp.
 
-**STB Operations Platform**, internship project (C# microservices)
+<img src="assets/atelier-1.jpg" width="49%" alt="Atelier home page"> <img src="assets/atelier-2.jpg" width="49%" alt="Atelier gallery"> 
 
-<img src="assets/stb-1.jpg" width="49%" alt="STB equipment management">
-<img src="assets/stb-2.jpg" width="49%" alt="STB agency map">
+### FinTrust
+💻 [Desktop](https://github.com/mohamed-hedi-kaouech/Esprit-PIDEV-3A28-2026-FinTrust) · [Web](https://github.com/mohamed-hedi-kaouech/Esprit-PIDEV-3A28-2526-Symfony-Fintrust)
 
-**Local Budget** and **Lumen Post**, Flutter mobile apps
+Digital banking platform built as a team at Esprit: KYC, wallets, loans and budgets. JavaFX and MySQL.
 
-<img src="assets/localbudget-history.jpg" width="16%" alt="Local Budget history">
-<img src="assets/localbudget-insights.jpg" width="16%" alt="Local Budget insights">
-<img src="assets/localbudget-add.jpg" width="16%" alt="Local Budget add expense">
-<img src="assets/lumen-lamp.jpg" width="16%" alt="Lumen Post lamp">
-<img src="assets/lumen-eye.jpg" width="16%" alt="Lumen Post eye">
+<img src="assets/fintrust-1.jpg" width="49%" alt="FinTrust admin dashboard"> <img src="assets/fintrust-2.jpg" width="49%" alt="FinTrust client dashboard"> 
 
-**Aqua** smart farm dashboard
+### STB Operations Platform
+💻 [Code](https://github.com/mohamed-hedi-kaouech/STB-Stage-2026)
 
-<img src="assets/aqua-board.jpg" width="70%" alt="Aqua smart farm board">
+Internship project at STB Bank: equipment, maintenance, suppliers and work orders, on C# microservices.
+
+<img src="assets/stb-1.jpg" width="49%" alt="STB equipment management"> <img src="assets/stb-2.jpg" width="49%" alt="STB agency map"> 
+
+### Local Budget
+💻 [Code](https://github.com/mohamed-hedi-kaouech/LocalBudget)
+
+Privacy-first budget and expense tracker in Flutter. No account, the data stays on the phone.
+
+<img src="assets/localbudget-history.jpg" width="24%" alt="localbudget-history"> <img src="assets/localbudget-insights.jpg" width="24%" alt="localbudget-insights"> <img src="assets/localbudget-add.jpg" width="24%" alt="localbudget-add">
+
+### Lumen Post
+Source not published yet
+
+Send a message with flashes of light: the lamp turns text into Morse and blinks the torch, the eye reads it back through the camera. Flutter.
+
+<img src="assets/lumen-lamp.jpg" width="24%" alt="lumen-lamp"> <img src="assets/lumen-eye.jpg" width="24%" alt="lumen-eye">
+
+### Aqua smart farm
+💻 [Hardware code](https://github.com/LumosDhia/hackathon-kizuna-aqua/tree/main/hardware)
+
+ESP32 board reading soil, tank, rain and air sensors and driving a water pump. Kizuna Hackathon 2026, team of four.
+
+<img src="assets/aqua-board.jpg" width="60%" alt="Aqua smart farm board">
+
+🌐 This portfolio, self-hosted on my homelab: [hedikaouech.com](https://www.hedikaouech.com)
 
 ## 🛠️ Tools
 
