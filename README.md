@@ -38,6 +38,41 @@ Services run in Docker, protected by a firewall and Fail2ban, with daily backups
 | [localbudget](https://github.com/mohamed-hedi-kaouech/localbudget) | Privacy-first budget and expense tracker | Flutter |
 | [Atelier Kaouech](https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/) | Live website for a carpentry workshop | HTML, CSS, JavaScript |
 
+## 🌍 Live apps
+
+| App | Link |
+|---|---|
+| Portfolio, self-hosted on my homelab | [hedikaouech.com](https://www.hedikaouech.com) |
+| KT Pro, workwear showcase and ordering site | [ktprobyalvs.com](https://ktprobyalvs.com/) |
+| Atelier Kaouech, carpentry workshop website | [mohamed-hedi-kaouech.github.io/Atelier-Kaouech](https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/) |
+
+<a href="https://ktprobyalvs.com/"><img src="assets/ktpro-1.jpg" width="49%" alt="KT Pro home page"></a>
+<a href="https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/"><img src="assets/atelier-1.jpg" width="49%" alt="Atelier Kaouech home page"></a>
+
+## 📸 Screenshots
+
+**FinTrust**, digital banking platform (JavaFX)
+
+<img src="assets/fintrust-1.jpg" width="49%" alt="FinTrust admin dashboard">
+<img src="assets/fintrust-2.jpg" width="49%" alt="FinTrust client dashboard">
+
+**STB Operations Platform**, internship project (C# microservices)
+
+<img src="assets/stb-1.jpg" width="49%" alt="STB equipment management">
+<img src="assets/stb-2.jpg" width="49%" alt="STB agency map">
+
+**Local Budget** and **Lumen Post**, Flutter mobile apps
+
+<img src="assets/localbudget-history.jpg" width="16%" alt="Local Budget history">
+<img src="assets/localbudget-insights.jpg" width="16%" alt="Local Budget insights">
+<img src="assets/localbudget-add.jpg" width="16%" alt="Local Budget add expense">
+<img src="assets/lumen-lamp.jpg" width="16%" alt="Lumen Post lamp">
+<img src="assets/lumen-eye.jpg" width="16%" alt="Lumen Post eye">
+
+**Aqua** smart farm dashboard
+
+<img src="assets/aqua-board.jpg" width="70%" alt="Aqua smart farm board">
+
 ## 🛠️ Tools
 
 ![Skills](https://skillicons.dev/icons?i=php,symfony,java,cs,python,js,html,css,mysql,postgres,docker,linux,debian,nginx,cloudflare,arduino,git&perline=9)
