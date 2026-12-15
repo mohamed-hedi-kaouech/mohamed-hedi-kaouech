@@ -36,7 +36,7 @@ Services run in Docker, protected by a firewall and Fail2ban, with daily backups
 | [FinTrust (web)](https://github.com/mohamed-hedi-kaouech/Esprit-PIDEV-3A28-2526-Symfony-Fintrust) | Digital banking platform, team project at Esprit | Symfony, MySQL |
 | [FinTrust (desktop)](https://github.com/mohamed-hedi-kaouech/Esprit-PIDEV-3A28-2026-FinTrust) | Desktop side of the same platform | Java, JavaFX |
 | [localbudget](https://github.com/mohamed-hedi-kaouech/localbudget) | Privacy-first budget and expense tracker | Flutter |
-| [Atelier Kaouech](https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/) | Live website for a carpentry workshop | HTML, CSS, JavaScript |
+| [Atelier Kaouech](https://atelierkaouech.hedikaouech.com) | Live website for a carpentry workshop | HTML, CSS, JavaScript |
 
 ## 🌍 Live apps
 
@@ -44,10 +44,10 @@ Services run in Docker, protected by a firewall and Fail2ban, with daily backups
 |---|---|
 | Portfolio, self-hosted on my homelab | [hedikaouech.com](https://www.hedikaouech.com) |
 | KT Pro, workwear showcase and ordering site | [ktprobyalvs.com](https://ktprobyalvs.com/) |
-| Atelier Kaouech, carpentry workshop website | [mohamed-hedi-kaouech.github.io/Atelier-Kaouech](https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/) |
+| Atelier Kaouech, carpentry workshop website | [atelierkaouech.hedikaouech.com](https://atelierkaouech.hedikaouech.com) |
 
 <a href="https://ktprobyalvs.com/"><img src="assets/ktpro-1.jpg" width="49%" alt="KT Pro home page"></a>
-<a href="https://mohamed-hedi-kaouech.github.io/Atelier-Kaouech/"><img src="assets/atelier-1.jpg" width="49%" alt="Atelier Kaouech home page"></a>
+<a href="https://atelierkaouech.hedikaouech.com"><img src="assets/atelier-1.jpg" width="49%" alt="Atelier Kaouech home page"></a>
 
 ## 📸 Screenshots
 
